@@ -1,343 +1,568 @@
 {
-	"$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
-	"version": "2.1.0",
-	"runs": [
-		{
-			"tool": {
-				"driver": {
-					"name": "CORA",
-					"version": "0.0.0",
-					"semanticVersion": "0.0.0",
-					"informationUri": "https://cora.vispero.com/docs/",
-					"rules": [
-						{
-							"id": "axe/button-name",
-							"shortDescription": { "text": "Buttons need a name" },
-							"fullDescription": { "text": "Buttons must have discernible text" },
-							"help": {
-								"text": "Buttons need a name\n\nButtons must have discernible text\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/button-name\n\nWCAG success criteria:\n4.1.2 Name, Role, Value (Level A): https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html",
-								"markdown": "Buttons need a name\n\nButtons must have discernible text\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/button-name>)\n\nWCAG success criteria:\n\n- [4\\.1\\.2 Name\\, Role\\, Value \\(Level A\\)](<https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html>)"
-							},
-							"helpUri": "https://cora.vispero.com/guidance/rules/axe/button-name",
-							"properties": { "tags": ["accessibility", "wcag-4.1.2"], "problem.severity": "error" }
-						},
-						{
-							"id": "axe/color-contrast",
-							"shortDescription": { "text": "Text needs enough contrast" },
-							"fullDescription": {
-								"text": "Elements must meet minimum color contrast ratio thresholds"
-							},
-							"help": {
-								"text": "Text needs enough contrast\n\nElements must meet minimum color contrast ratio thresholds\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/color-contrast\n\nWCAG success criteria:\n1.4.3 Contrast (Minimum) (Level AA): https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
-								"markdown": "Text needs enough contrast\n\nElements must meet minimum color contrast ratio thresholds\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/color-contrast>)\n\nWCAG success criteria:\n\n- [1\\.4\\.3 Contrast \\(Minimum\\) \\(Level AA\\)](<https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html>)"
-							},
-							"helpUri": "https://cora.vispero.com/guidance/rules/axe/color-contrast",
-							"properties": { "tags": ["accessibility", "wcag-1.4.3"], "problem.severity": "error" }
-						},
-						{
-							"id": "text-alternatives",
-							"shortDescription": { "text": "Images need alternative text" },
-							"fullDescription": { "text": "Images must have alternative text" },
-							"help": {
-								"text": "Images need alternative text\n\nImages must have alternative text\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/image-alt\n\nWCAG success criteria:\n1.1.1 Non-text Content (Level A): https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
-								"markdown": "Images need alternative text\n\nImages must have alternative text\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/image-alt>)\n\nWCAG success criteria:\n\n- [1\\.1\\.1 Non\\-text Content \\(Level A\\)](<https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html>)"
-							},
-							"helpUri": "https://cora.vispero.com/guidance/rules/axe/image-alt",
-							"properties": { "tags": ["accessibility", "wcag-1.1.1"], "problem.severity": "error" }
-						}
-					]
-				}
-			},
-			"columnKind": "utf16CodeUnits",
-			"newlineSequences": ["\r\n", "\n", "\r", " ", " "],
-			"results": [
-				{
-					"ruleId": "axe/button-name",
-					"ruleIndex": 0,
-					"kind": "fail",
-					"level": "error",
-					"message": {
-						"text": "Buttons need a name\nElement does not have inner text that is visible to screen readers\nPage: http://localhost:5173/\nElement: a.more\nRules: axe/button-name\nDecision: False positive (no longer applies, so the issue waits on a new decision)"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "a.more",
-									"fullyQualifiedName": "http://localhost:5173/ >> a.more"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "e04e2874a2ee61abde99a835dec3f083",
-						"cora/element/v1": "e04e2874a2ee61abde99a835dec3f083"
-					},
-					"baselineState": "new",
-					"properties": {
-						"rules": ["axe/button-name"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "false-positive",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": false
-						}
-					}
-				},
-				{
-					"ruleId": "axe/button-name",
-					"ruleIndex": 0,
-					"kind": "fail",
-					"level": "error",
-					"message": {
-						"text": "Buttons need a name\nElement does not have inner text that is visible to screen readers\nPage: http://localhost:5173/\nElement: button.close\nRules: axe/button-name"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "button.close",
-									"fullyQualifiedName": "http://localhost:5173/ >> button.close"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "ff70a239428a7d3ceb74acfd1e844e20",
-						"cora/element/v1": "ff70a239428a7d3ceb74acfd1e844e20"
-					},
-					"baselineState": "unchanged",
-					"properties": {
-						"rules": ["axe/button-name"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }]
-					}
-				},
-				{
-					"ruleId": "text-alternatives",
-					"ruleIndex": 2,
-					"kind": "fail",
-					"level": "error",
-					"message": {
-						"text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/\nElement: img.logo\nRules: axe/image-alt\nDecision: False positive: The logo is a link whose name the surrounding anchor gives"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "img.logo",
-									"fullyQualifiedName": "http://localhost:5173/ >> img.logo"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "3f62d63598bbdd3b6dfe508ae165764d",
-						"cora/element/v1": "3f62d63598bbdd3b6dfe508ae165764d"
-					},
-					"baselineState": "unchanged",
-					"suppressions": [
-						{
-							"kind": "external",
-							"status": "accepted",
-							"justification": "The logo is a link whose name the surrounding anchor gives"
-						}
-					],
-					"properties": {
-						"rules": ["axe/image-alt"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "false-positive",
-							"justification": "The logo is a link whose name the surrounding anchor gives",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": true
-						}
-					}
-				},
-				{
-					"ruleId": "text-alternatives",
-					"ruleIndex": 2,
-					"kind": "fail",
-					"level": "error",
-					"message": {
-						"text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/\nElement: img.hero\nRules: axe/image-alt\nDecision: Won't fix: The hero image is replaced in the redesign"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "img.hero",
-									"fullyQualifiedName": "http://localhost:5173/ >> img.hero"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "9b36bddcada53deafe015df778ebfaee",
-						"cora/element/v1": "9b36bddcada53deafe015df778ebfaee"
-					},
-					"baselineState": "unchanged",
-					"suppressions": [
-						{
-							"kind": "external",
-							"status": "accepted",
-							"justification": "The hero image is replaced in the redesign"
-						}
-					],
-					"properties": {
-						"rules": ["axe/image-alt"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "wont-fix",
-							"justification": "The hero image is replaced in the redesign",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": true
-						}
-					}
-				},
-				{
-					"ruleId": "text-alternatives",
-					"ruleIndex": 2,
-					"kind": "fail",
-					"level": "error",
-					"message": {
-						"text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/about\nElement: img.banner\nRules: axe/image-alt\nDecision: False positive: The banner is decorative (no longer applies, so the issue waits on a new decision)"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "img.banner",
-									"fullyQualifiedName": "http://localhost:5173/about >> img.banner"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "d1a3ae75f219c4ea5c36008356e8b076",
-						"cora/element/v1": "d1a3ae75f219c4ea5c36008356e8b076"
-					},
-					"baselineState": "new",
-					"properties": {
-						"rules": ["axe/image-alt"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "false-positive",
-							"justification": "The banner is decorative",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": false
-						}
-					}
-				},
-				{
-					"ruleId": "axe/color-contrast",
-					"ruleIndex": 1,
-					"kind": "fail",
-					"level": "note",
-					"message": {
-						"text": "Text needs enough contrast\nElement has a background image\nPage: http://localhost:5173/\nElement: .hero > h2\nRules: axe/color-contrast\nDecision: Passes: Checked with a colour picker: 7.2:1 against the darkest part of the image"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": ".hero > h2",
-									"fullyQualifiedName": "http://localhost:5173/ >> .hero > h2"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "08b27998de5e35870f15f965188881be",
-						"cora/element/v1": "08b27998de5e35870f15f965188881be"
-					},
-					"suppressions": [
-						{
-							"kind": "external",
-							"status": "accepted",
-							"justification": "Checked with a colour picker: 7.2:1 against the darkest part of the image"
-						}
-					],
-					"properties": {
-						"tags": ["needs-review"],
-						"rules": ["axe/color-contrast"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "passes",
-							"justification": "Checked with a colour picker: 7.2:1 against the darkest part of the image",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": true
-						}
-					}
-				},
-				{
-					"ruleId": "axe/color-contrast",
-					"ruleIndex": 1,
-					"kind": "fail",
-					"level": "note",
-					"message": {
-						"text": "Text needs enough contrast\nElement is partially obscured by another element\nPage: http://localhost:5173/\nElement: footer p\nRules: axe/color-contrast\nDecision: Confirmed: The cookie banner hides the footer text at 1280 by 720"
-					},
-					"locations": [
-						{
-							"physicalLocation": { "artifactLocation": { "uri": ".", "uriBaseId": "%SRCROOT%" } },
-							"logicalLocations": [
-								{
-									"kind": "element",
-									"name": "footer p",
-									"fullyQualifiedName": "http://localhost:5173/ >> footer p"
-								}
-							]
-						}
-					],
-					"partialFingerprints": {
-						"primaryLocationLineHash": "b132037959d34cc1b76c4d99fab67c33",
-						"cora/element/v1": "b132037959d34cc1b76c4d99fab67c33"
-					},
-					"properties": {
-						"tags": ["needs-review"],
-						"rules": ["axe/color-contrast"],
-						"decidedBy": ["code"],
-						"combinations": [{ "browser": "chrome", "viewport": { "width": 1280, "height": 720 } }],
-						"states": [{ "reachedBy": "navigation" }],
-						"decision": {
-							"kind": "confirmed",
-							"justification": "The cookie banner hides the footer text at 1280 by 720",
-							"writer": { "by": "person" },
-							"date": "2026-11-30",
-							"holds": true
-						}
-					}
-				}
-			]
-		}
-	]
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "CORA",
+          "version": "0.0.0",
+          "semanticVersion": "0.0.0",
+          "informationUri": "https://cora.vispero.com/docs/",
+          "rules": [
+            {
+              "id": "axe/button-name",
+              "shortDescription": {
+                "text": "Buttons need a name"
+              },
+              "fullDescription": {
+                "text": "Buttons must have discernible text"
+              },
+              "help": {
+                "text": "Buttons need a name\n\nButtons must have discernible text\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/button-name\n\nWCAG success criteria:\n4.1.2 Name, Role, Value (Level A): https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html",
+                "markdown": "Buttons need a name\n\nButtons must have discernible text\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/button-name>)\n\nWCAG success criteria:\n\n- [4\\.1\\.2 Name\\, Role\\, Value \\(Level A\\)](<https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html>)"
+              },
+              "helpUri": "https://cora.vispero.com/guidance/rules/axe/button-name",
+              "properties": {
+                "tags": [
+                  "accessibility",
+                  "wcag-4.1.2"
+                ],
+                "problem.severity": "error"
+              }
+            },
+            {
+              "id": "axe/color-contrast",
+              "shortDescription": {
+                "text": "Text needs enough contrast"
+              },
+              "fullDescription": {
+                "text": "Elements must meet minimum color contrast ratio thresholds"
+              },
+              "help": {
+                "text": "Text needs enough contrast\n\nElements must meet minimum color contrast ratio thresholds\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/color-contrast\n\nWCAG success criteria:\n1.4.3 Contrast (Minimum) (Level AA): https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+                "markdown": "Text needs enough contrast\n\nElements must meet minimum color contrast ratio thresholds\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/color-contrast>)\n\nWCAG success criteria:\n\n- [1\\.4\\.3 Contrast \\(Minimum\\) \\(Level AA\\)](<https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html>)"
+              },
+              "helpUri": "https://cora.vispero.com/guidance/rules/axe/color-contrast",
+              "properties": {
+                "tags": [
+                  "accessibility",
+                  "wcag-1.4.3"
+                ],
+                "problem.severity": "error"
+              }
+            },
+            {
+              "id": "text-alternatives",
+              "shortDescription": {
+                "text": "Images need alternative text"
+              },
+              "fullDescription": {
+                "text": "Images must have alternative text"
+              },
+              "help": {
+                "text": "Images need alternative text\n\nImages must have alternative text\n\nHow to fix: https://cora.vispero.com/guidance/rules/axe/image-alt\n\nWCAG success criteria:\n1.1.1 Non-text Content (Level A): https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html",
+                "markdown": "Images need alternative text\n\nImages must have alternative text\n\n[How to fix](<https://cora.vispero.com/guidance/rules/axe/image-alt>)\n\nWCAG success criteria:\n\n- [1\\.1\\.1 Non\\-text Content \\(Level A\\)](<https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html>)"
+              },
+              "helpUri": "https://cora.vispero.com/guidance/rules/axe/image-alt",
+              "properties": {
+                "tags": [
+                  "accessibility",
+                  "wcag-1.1.1"
+                ],
+                "problem.severity": "error"
+              }
+            }
+          ]
+        }
+      },
+      "columnKind": "utf16CodeUnits",
+      "newlineSequences": [
+        "\r\n",
+        "\n",
+        "\r",
+        "\u2028",
+        "\u2029"
+      ],
+      "results": [
+        {
+          "ruleId": "axe/button-name",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Buttons need a name\nElement does not have inner text that is visible to screen readers\nPage: http://localhost:5173/\nElement: a.more\nRules: axe/button-name\nDecision: False positive (no longer applies, so the issue waits on a new decision)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page0.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 10,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "a.more",
+                  "fullyQualifiedName": "http://localhost:5173/ >> a.more"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "e04e2874a2ee61abde99a835dec3f083",
+            "cora/element/v1": "e04e2874a2ee61abde99a835dec3f083"
+          },
+          "baselineState": "new",
+          "properties": {
+            "rules": [
+              "axe/button-name"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "false-positive",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": false
+            }
+          }
+        },
+        {
+          "ruleId": "axe/button-name",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Buttons need a name\nElement does not have inner text that is visible to screen readers\nPage: http://localhost:5173/\nElement: button.close\nRules: axe/button-name"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page1.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "button.close",
+                  "fullyQualifiedName": "http://localhost:5173/ >> button.close"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "ff70a239428a7d3ceb74acfd1e844e20",
+            "cora/element/v1": "ff70a239428a7d3ceb74acfd1e844e20"
+          },
+          "baselineState": "unchanged",
+          "properties": {
+            "rules": [
+              "axe/button-name"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ]
+          }
+        },
+        {
+          "ruleId": "text-alternatives",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/\nElement: img.logo\nRules: axe/image-alt\nDecision: False positive: The logo is a link whose name the surrounding anchor gives"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page2.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 12,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "img.logo",
+                  "fullyQualifiedName": "http://localhost:5173/ >> img.logo"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "3f62d63598bbdd3b6dfe508ae165764d",
+            "cora/element/v1": "3f62d63598bbdd3b6dfe508ae165764d"
+          },
+          "baselineState": "unchanged",
+          "suppressions": [
+            {
+              "kind": "external",
+              "status": "accepted",
+              "justification": "The logo is a link whose name the surrounding anchor gives"
+            }
+          ],
+          "properties": {
+            "rules": [
+              "axe/image-alt"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "false-positive",
+              "justification": "The logo is a link whose name the surrounding anchor gives",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": true
+            }
+          }
+        },
+        {
+          "ruleId": "text-alternatives",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/\nElement: img.hero\nRules: axe/image-alt\nDecision: Won't fix: The hero image is replaced in the redesign"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page3.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "img.hero",
+                  "fullyQualifiedName": "http://localhost:5173/ >> img.hero"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "9b36bddcada53deafe015df778ebfaee",
+            "cora/element/v1": "9b36bddcada53deafe015df778ebfaee"
+          },
+          "baselineState": "unchanged",
+          "suppressions": [
+            {
+              "kind": "external",
+              "status": "accepted",
+              "justification": "The hero image is replaced in the redesign"
+            }
+          ],
+          "properties": {
+            "rules": [
+              "axe/image-alt"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "wont-fix",
+              "justification": "The hero image is replaced in the redesign",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": true
+            }
+          }
+        },
+        {
+          "ruleId": "text-alternatives",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Images need alternative text\nElement does not have an alt attribute\nPage: http://localhost:5173/about\nElement: img.banner\nRules: axe/image-alt\nDecision: False positive: The banner is decorative (no longer applies, so the issue waits on a new decision)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page4.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 14,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "img.banner",
+                  "fullyQualifiedName": "http://localhost:5173/about >> img.banner"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "d1a3ae75f219c4ea5c36008356e8b076",
+            "cora/element/v1": "d1a3ae75f219c4ea5c36008356e8b076"
+          },
+          "baselineState": "new",
+          "properties": {
+            "rules": [
+              "axe/image-alt"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "false-positive",
+              "justification": "The banner is decorative",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": false
+            }
+          }
+        },
+        {
+          "ruleId": "axe/color-contrast",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Text needs enough contrast\nElement has a background image\nPage: http://localhost:5173/\nElement: .hero > h2\nRules: axe/color-contrast\nDecision: Passes: Checked with a colour picker: 7.2:1 against the darkest part of the image"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page5.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 15,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": ".hero > h2",
+                  "fullyQualifiedName": "http://localhost:5173/ >> .hero > h2"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "08b27998de5e35870f15f965188881be",
+            "cora/element/v1": "08b27998de5e35870f15f965188881be"
+          },
+          "suppressions": [
+            {
+              "kind": "external",
+              "status": "accepted",
+              "justification": "Checked with a colour picker: 7.2:1 against the darkest part of the image"
+            }
+          ],
+          "properties": {
+            "tags": [
+              "needs-review"
+            ],
+            "rules": [
+              "axe/color-contrast"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "passes",
+              "justification": "Checked with a colour picker: 7.2:1 against the darkest part of the image",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": true
+            }
+          }
+        },
+        {
+          "ruleId": "axe/color-contrast",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Text needs enough contrast\nElement is partially obscured by another element\nPage: http://localhost:5173/\nElement: footer p\nRules: axe/color-contrast\nDecision: Confirmed: The cookie banner hides the footer text at 1280 by 720"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Page6.tsx",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 3
+                }
+              },
+              "logicalLocations": [
+                {
+                  "kind": "element",
+                  "name": "footer p",
+                  "fullyQualifiedName": "http://localhost:5173/ >> footer p"
+                }
+              ]
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "b132037959d34cc1b76c4d99fab67c33",
+            "cora/element/v1": "b132037959d34cc1b76c4d99fab67c33"
+          },
+          "properties": {
+            "tags": [
+              "needs-review"
+            ],
+            "rules": [
+              "axe/color-contrast"
+            ],
+            "decidedBy": [
+              "code"
+            ],
+            "combinations": [
+              {
+                "browser": "chrome",
+                "viewport": {
+                  "width": 1280,
+                  "height": 720
+                }
+              }
+            ],
+            "states": [
+              {
+                "reachedBy": "navigation"
+              }
+            ],
+            "decision": {
+              "kind": "confirmed",
+              "justification": "The cookie banner hides the footer text at 1280 by 720",
+              "writer": {
+                "by": "person"
+              },
+              "date": "2026-11-30",
+              "holds": true
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
